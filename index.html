@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pirate Boat Battle</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="game-container">
+    <canvas id="game-canvas"></canvas>
+
+    <!-- Island scene UI -->
+    <div id="island-ui">
+      <button id="play-btn">PLAY</button>
+    </div>
+
+    <!-- Ship scene UI: hotbar -->
+    <div id="ship-ui" class="hidden">
+      <div id="hotbar">
+        <div class="hotbar-slot selected" data-weapon="sword" title="Sword">
+          <span class="hotbar-icon">⚔️</span>
+          <span class="hotbar-label">Sword</span>
+        </div>
+        <div class="hotbar-slot" data-weapon="rocket" title="Rocket Launcher">
+          <span class="hotbar-icon">🚀</span>
+          <span class="hotbar-label">Rocket</span>
+        </div>
+        <div class="hotbar-slot" data-weapon="bomb" title="Bomb">
+          <span class="hotbar-icon">💣</span>
+          <span class="hotbar-label">Bomb</span>
+        </div>
+      </div>
+      <div id="crosshair"></div>
+    </div>
+
+    <!-- HUD -->
+    <div id="hud" class="hidden">
+      <div id="enemy-ships">Enemy ships: <span id="enemy-count">4</span></div>
+      <div id="controls-hint">WASD = move ship · Click = attack · Orbit = drag</div>
+    </div>
+  </div>
+
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "https://unpkg.com/three@0.160.0/build/three.module.js",
+        "three/addons/": "https://unpkg.com/three@0.160.0/examples/jsm/"
+      }
+    }
+  </script>
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
